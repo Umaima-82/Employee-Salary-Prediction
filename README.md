@@ -1,2 +1,3 @@
-# Employee-Salary-Prediction
-Employee Salary Prediction using Linear Regression and Streamlit Dashboard
+## Live Dashboard
+
+Dashboard Link: https://employee-salary-prediction-dckk9dcaww8lytsuvmohkd.streamlit.app
